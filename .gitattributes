@@ -1,0 +1,8 @@
+# 줄바꿈 통일: 저장소에는 LF 로 저장하고, Windows 전용 스크립트만 CRLF 유지
+* text=auto eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+*.jar binary
+*.png binary
+*.svg text

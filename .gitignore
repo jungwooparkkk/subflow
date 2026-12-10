@@ -1,0 +1,22 @@
+# 저장소 전체 공통 규칙 (backend/, frontend/ 의 .gitignore 와 함께 적용)
+
+# 비밀 값: 환경변수 파일과 로컬 전용 설정은 절대 커밋하지 않는다
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+application-local.yaml
+application-local.yml
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 편집기
+.idea/
+*.iml
+
+# 로그
+*.log
